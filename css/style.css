@@ -740,12 +740,6 @@ video{
   width: 70%;
 }
 
-.coche{
-  max-width: 400px;
-  width:40%;
-  margin-top: 20px;
-}
-
 @keyframes gentle-bounce {
   0%, 100% {
     transform: translateY(0);
@@ -943,6 +937,33 @@ video{
 
 .subrayado{
   text-decoration: underline;
+}
+
+.coche-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.flex{
+  flex: 1;
+  height: 1px;
+}
+
+.coche{
+  width: 40%;
+  max-width: 400px;
+  height: auto;
+  margin-top: 20px;
+}
+
+.end{
+  width: 20%;
+  max-width: 200px;
+}
+
+.presentacion-card {
+  transform: rotate(1.2deg);
 }
 
 @keyframes envelope-sway{
